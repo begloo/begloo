@@ -1,16 +1,17 @@
-## Hi there 👋
+# BEGLOO
 
-<!--
-**begloo/begloo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Build Bold.**
 
-Here are some ideas to get you started:
+— BEGLOO
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Washington · Global
+
+begloo.world • begloo.io • beglooworld (X/IG/YouTube)
+
+---
+
+### About
+BEGLOO is a future-facing house of creation — quietly building digital experiences, real-world product, and generational value. we operate with calm ambition and long-term discipline.
+
+### Contact
+info@begloo.io
